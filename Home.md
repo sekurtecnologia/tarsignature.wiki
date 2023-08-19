@@ -4,7 +4,7 @@
 
 Este plugin tem por objetivo fornecer suporte à assinatura eletrônica do cliente, por meio de dispositivos móveis, nos casos de atendimentos locais. Desta forma para cada atendimento realizado de forma presencial no seu cliente, você poderá coletar a assinatura dele validando sa informações inseridas no chamado, dispensando papel e demonstrando evolução tecnológica do seu suporte técnico.
 
-![GLPI](https://imagem.app/image/bvWIgk)
+![image](https://github.com/sekurtecnologia/tarsignature/assets/73944931/faa4cfb5-e127-46a6-bd00-8c1c813e7f7e)
 
 O plugin funciona de forma simples e objetiva:
 
